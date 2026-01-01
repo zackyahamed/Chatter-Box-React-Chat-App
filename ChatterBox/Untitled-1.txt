@@ -1,0 +1,13 @@
+
+
+
+time updated
+load only users with chats in home page
+all user page
+show the number when no chats with other users
+settings page
+logout with model 
+Delete
+added keyboard awoiding view and use ref to always show latest message
+
+ 
